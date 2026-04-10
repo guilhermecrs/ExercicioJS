@@ -1,22 +1,21 @@
-   const prompt = require('prompt-sync')();
+const prompt = require('prompt-sync')();
 
-   let  x = Number(prompt("Qual valor de A ?"));
-   console.log("Valor de A Inserido com sucesso :" + x);
+let  x = Number(prompt("Qual valor de A ?"));
+console.log("Valor de A Inserido com sucesso :" + x);
 
-   let y = Number(prompt("Qual valor de B ?"));
-   console.log("Valor de B inserido com sucesso :" + y);
+let y = Number(prompt("Qual valor de B ?"));
+console.log("Valor de B inserido com sucesso :" + y);
 
-   let z = Number(prompt("Qual valor de C ?"));
-   console.log("Valor de C inserido com sucesso :" + z);
+let z = Number(prompt("Qual valor de C ?"));
+console.log("Valor de C inserido com sucesso :" + z);
 
-   let soma 
-   soma = (x + y);
+let soma 
+soma = (x + y);
   
 
-   if(soma < z){
-    console.log("Sua soma foi menor que o valor inserdo no C:" + z ,"Soma:" + soma);
+if(soma < z){
+   console.log("Sua soma foi menor que o valor inserdo no C:" + z ,"Soma:" + soma);
 
-   }
-   else{
-    console.log("Sua soma foi maior que o valor inserdo no C:" + z, "Soma:" + soma)
-   }
+}else{
+ console.log("Sua soma foi maior que o valor inserdo no C:" + z, "Soma:" + soma)
+}
