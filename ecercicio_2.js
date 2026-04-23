@@ -1,6 +1,6 @@
 const prompt = require('prompt-sync')();
 
-
+//Faça um algoritmo para receber um número qualquer e imprimir na tela se o número é par ou ímpar, positivo ou negativo.
 
     let divisao = (x % 2 === 0);
     let negativo = (x < 0);
